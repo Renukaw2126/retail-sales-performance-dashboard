@@ -48,7 +48,7 @@ Key data cleaning steps included:
 
 ## Dashboard Preview
 
-See the screenshots available in the Docs/Screenshots folder.
+https://github.com/Renukaw2126/retail-sales-performance-dashboard/blob/main/Docs/Screenshots/retail_sales_dashboard.PNG
 
 ## Author
 
